@@ -1,0 +1,163 @@
+📘 Company Policy Manual
+
+Company Name: TechNova Solutions Pvt Ltd
+Version: 1.0
+Effective Date: January 1, 2026
+
+1. Code of Conduct
+
+All employees must maintain professionalism, integrity, and respect in the workplace.
+
+Employees are expected to:
+
+Treat colleagues with respect and dignity.
+
+Avoid discriminatory or harassing behavior.
+
+Maintain confidentiality of company and client information.
+
+Comply with all applicable laws and regulations.
+
+Violation of the Code of Conduct may result in disciplinary action, including termination.
+
+2. Attendance and Working Hours
+
+Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday.
+
+Employees are required to:
+
+Log in attendance through the company portal.
+
+Inform their manager in case of absence.
+
+Apply for leave through the HR system.
+
+Repeated unauthorized absences may lead to disciplinary review.
+
+3. Leave Policy
+
+Employees are entitled to the following leaves per calendar year:
+
+20 Paid Leave (PL)
+
+10 Sick Leave (SL)
+
+12 Casual Leave (CL)
+
+Sick leave exceeding 2 consecutive days requires a medical certificate.
+
+Unused paid leave may be carried forward up to 15 days.
+
+4. Remote Work Policy
+
+Employees may work remotely upon manager approval.
+
+Remote work guidelines:
+
+Maintain availability during working hours.
+
+Attend all scheduled virtual meetings.
+
+Ensure stable internet connectivity.
+
+Protect company data when working outside office premises.
+
+The company reserves the right to revoke remote work privileges.
+
+5. Information Security Policy
+
+All employees must safeguard company data.
+
+Employees must:
+
+Use strong passwords and multi-factor authentication.
+
+Not share login credentials.
+
+Avoid using public Wi-Fi for accessing confidential data.
+
+Report suspected security breaches immediately to IT.
+
+Violation of security policies may lead to legal action.
+
+6. IT and Acceptable Use Policy
+
+Company devices and networks must be used for official purposes only.
+
+Prohibited activities:
+
+Downloading unauthorized software.
+
+Accessing inappropriate websites.
+
+Sharing confidential files externally without approval.
+
+Installing pirated software.
+
+Monitoring of company systems may occur without prior notice.
+
+7. Anti-Harassment Policy
+
+TechNova Solutions maintains a zero-tolerance policy for harassment.
+
+Harassment includes:
+
+Unwelcome verbal or physical conduct.
+
+Offensive jokes or comments.
+
+Threatening behavior.
+
+Sexual harassment.
+
+Complaints can be reported to HR confidentially.
+
+8. Performance Evaluation Policy
+
+Employee performance is reviewed annually.
+
+Evaluation criteria include:
+
+Quality of work
+
+Team collaboration
+
+Meeting deadlines
+
+Innovation and initiative
+
+Performance ratings influence salary increments and promotions.
+
+9. Confidentiality Agreement
+
+Employees must not disclose:
+
+Client data
+
+Business strategies
+
+Financial records
+
+Source code or proprietary systems
+
+Confidentiality obligations continue even after employment ends.
+
+10. Termination Policy
+
+Employment may be terminated due to:
+
+Misconduct
+
+Performance issues
+
+Policy violations
+
+Business restructuring
+
+Notice period:
+
+30 days for employees
+
+Immediate termination in case of severe misconduct
+
+Final settlement will be processed within 30 days of exit.

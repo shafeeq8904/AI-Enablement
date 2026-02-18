@@ -1,0 +1,7 @@
+chromadb==0.4.24
+pypdf2
+python-docx
+sentence-transformers
+streamlit
+langchain-community
+boto3
